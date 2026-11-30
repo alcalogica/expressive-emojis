@@ -7,41 +7,51 @@ Inspired by the classic animated emoticons of early internet forums, the project
 ## Emoji Gallery
 
 <p>
-  <img src="smile.webp" height="32" alt="Smile">
-  <img src="hahaha.webp" height="32" alt="Hahaha">
-  <img src="laughing.webp" height="32" alt="Laughing">
-  <img src="rolling-laughing.webp" height="32" alt="Rolling laughing">
-  <img src="grin.webp" height="32" alt="Grin">
-  <img src="wink.webp" height="32" alt="Wink">
-  <img src="blushing.webp" height="32" alt="Blushing">
-  <img src="flirty.webp" height="32" alt="Flirty">
-  <img src="love.webp" height="32" alt="Love">
-  <img src="hug.webp" height="32" alt="Hug">
-  <img src="hugging.webp" height="32" alt="Hugging">
-  <img src="bouquet.webp" height="32" alt="Bouquet">
-  <img src="dance.webp" height="32" alt="Dance">
-  <img src="thumbs-up.webp" height="32" alt="Thumbs up">
-  <img src="peace.webp" height="32" alt="Peace">
-  <img src="praying.webp" height="32" alt="Praying">
-  <img src="whistle.webp" height="32" alt="Whistle">
-  <img src="popcorn.webp" height="32" alt="Popcorn">
-  <img src="idea.webp" height="32" alt="Idea">
-  <img src="scratching-head.webp" height="32" alt="Scratching head">
-  <img src="shocked.webp" height="32" alt="Shocked">
-  <img src="faint.webp" height="32" alt="Faint">
-  <img src="yawning.webp" height="32" alt="Yawning">
-  <img src="rolling-eyes.webp" height="32" alt="Rolling eyes">
-  <img src="arms-crossed.webp" height="32" alt="Arms crossed">
-  <img src="thumbs-down.webp" height="32" alt="Thumbs down">
-  <img src="stop.webp" height="32" alt="Stop">
-  <img src="facepalm.webp" height="32" alt="Facepalm">
-  <img src="exasperation.webp" height="32" alt="Exasperation">
-  <img src="cry.webp" height="32" alt="Cry">
-  <img src="sick.webp" height="32" alt="Sick">
-  <img src="pulling-hair.webp" height="32" alt="Pulling hair">
-  <img src="banging-head.webp" height="32" alt="Banging head">
-  <img src="angry.webp" height="32" alt="Angry">
-  <img src="angry-shooting.webp" height="32" alt="Angry shooting">
+  <img src="smile.webp" height="32" align="middle" alt="Smile">
+  <img src="grin.webp" height="32" align="middle" alt="Grin">
+  <img src="hahaha.webp" height="32" align="middle" alt="Hahaha">
+  <img src="laughing.webp" height="32" align="middle" alt="Laughing">
+  <img src="rolling-laughing.webp" height="32" align="middle" alt="Rolling laughing">
+  <img src="giggling.webp" height="32" align="middle" alt="Giggling">
+  <img src="wink.webp" height="32" align="middle" alt="Wink">
+  <img src="cheeky.webp" height="32" align="middle" alt="Cheeky">
+  <img src="smirk.webp" height="32" align="middle" alt="Smirk">
+  <img src="blushing.webp" height="32" align="middle" alt="Blushing">
+  <img src="flirty.webp" height="32" align="middle" alt="Flirty">
+  <img src="love.webp" height="32" align="middle" alt="Love">
+  <img src="hug.webp" height="32" align="middle" alt="Hug">
+  <img src="hugging.webp" height="32" align="middle" alt="Hugging">
+  <img src="bouquet.webp" height="32" align="middle" alt="Bouquet">
+  <img src="thumbs-up.webp" height="32" align="middle" alt="Thumbs up">
+  <img src="peace.webp" height="32" align="middle" alt="Peace">
+  <img src="cheers.webp" height="32" align="middle" alt="Cheers">
+  <img src="party.webp" height="32" align="middle" alt="Party">
+  <img src="dance.webp" height="32" align="middle" alt="Dance">
+  <img src="whistle.webp" height="32" align="middle" alt="Whistle">
+  <img src="devil.webp" height="32" align="middle" alt="Devil">
+  <img src="popcorn.webp" height="32" align="middle" alt="Popcorn">
+  <img src="praying.webp" height="32" align="middle" alt="Praying">
+  <img src="idea.webp" height="32" align="middle" alt="Idea">
+  <img src="scratching-head.webp" height="32" align="middle" alt="Scratching head">
+  <img src="surprise.webp" height="32" align="middle" alt="Surprise">
+  <img src="wait-what.webp" height="32" align="middle" alt="Wait, what?">
+  <img src="speechless.webp" height="32" align="middle" alt="Speechless">
+  <img src="shocked.webp" height="32" align="middle" alt="Shocked">
+  <img src="faint.webp" height="32" align="middle" alt="Faint">
+  <img src="yawning.webp" height="32" align="middle" alt="Yawning">
+  <img src="sick.webp" height="32" align="middle" alt="Sick">
+  <img src="sad.webp" height="32" align="middle" alt="Sad">
+  <img src="cry.webp" height="32" align="middle" alt="Crying">
+  <img src="facepalm.webp" height="32" align="middle" alt="Facepalm">
+  <img src="exasperation.webp" height="32" align="middle" alt="Exasperation">
+  <img src="annoyed.webp" height="32" align="middle" alt="Annoyed">
+  <img src="arms-crossed.webp" height="32" align="middle" alt="Arms crossed">
+  <img src="thumbs-down.webp" height="32" align="middle" alt="Thumbs down">
+  <img src="stop.webp" height="32" align="middle" alt="Stop">
+  <img src="pulling-hair.webp" height="32" align="middle" alt="Pulling hair">
+  <img src="banging-head.webp" height="32" align="middle" alt="Banging head">
+  <img src="angry.webp" height="32" align="middle" alt="Angry">
+  <img src="angry-shooting.webp" height="32" align="middle" alt="Angry shooting">
 </p>
 
 ## License
