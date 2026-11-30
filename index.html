@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expressive Emojis — alcalogica</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0969da;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    h1, h2, h3 {
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.1rem;
+    }
+
+    p, ul {
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .gallery-hint {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+
+    .emoji-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.35rem;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .emoji-btn:hover {
+      background: var(--bg);
+      border-color: var(--border);
+      transform: translateY(-1px);
+    }
+
+    .emoji-btn img {
+      height: 32px;
+      width: auto;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 0.75rem;
+    }
+
+    .attribution-box {
+      padding: 0.85rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    .attribution-box ul {
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      padding: 0.55rem 0.9rem;
+      background: var(--text);
+      color: var(--bg);
+      border-radius: 6px;
+      font-size: 0.85rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Expressive Emojis</h1>
+
+    <p>
+      A nostalgic collection of expressive, AI-assisted emojis, created and curated by
+      <strong>alcalogica</strong>.
+    </p>
+
+    <p>
+      Inspired by the classic animated emoticons of early internet forums, the project explores new
+      visual interpretations of familiar emotions, facial expressions and gestures, with an emphasis
+      on consistent sizing, expressive faces and gentle animation.
+    </p>
+
+    <h2>Emoji Gallery</h2>
+    <p class="gallery-hint">Click any emoji to copy its direct URL.</p>
+
+    <div class="gallery" id="emoji-gallery">
+      <button class="emoji-btn" type="button" data-file="smile.webp" title="Smile"><img src="smile.webp" height="32" alt="Smile"></button>
+      <button class="emoji-btn" type="button" data-file="grin.webp" title="Grin"><img src="grin.webp" height="32" alt="Grin"></button>
+      <button class="emoji-btn" type="button" data-file="hahaha.webp" title="Hahaha"><img src="hahaha.webp" height="32" alt="Hahaha"></button>
+      <button class="emoji-btn" type="button" data-file="laughing.webp" title="Laughing"><img src="laughing.webp" height="32" alt="Laughing"></button>
+      <button class="emoji-btn" type="button" data-file="rolling-laughing.webp" title="Rolling laughing"><img src="rolling-laughing.webp" height="32" alt="Rolling laughing"></button>
+      <button class="emoji-btn" type="button" data-file="giggling.webp" title="Giggling"><img src="giggling.webp" height="32" alt="Giggling"></button>
+      <button class="emoji-btn" type="button" data-file="wink.webp" title="Wink"><img src="wink.webp" height="32" alt="Wink"></button>
+      <button class="emoji-btn" type="button" data-file="cheeky.webp" title="Cheeky"><img src="cheeky.webp" height="32" alt="Cheeky"></button>
+      <button class="emoji-btn" type="button" data-file="smirk.webp" title="Smirk"><img src="smirk.webp" height="32" alt="Smirk"></button>
+      <button class="emoji-btn" type="button" data-file="blushing.webp" title="Blushing"><img src="blushing.webp" height="32" alt="Blushing"></button>
+      <button class="emoji-btn" type="button" data-file="flirty.webp" title="Flirty"><img src="flirty.webp" height="32" alt="Flirty"></button>
+      <button class="emoji-btn" type="button" data-file="love.webp" title="Love"><img src="love.webp" height="32" alt="Love"></button>
+      <button class="emoji-btn" type="button" data-file="hug.webp" title="Hug"><img src="hug.webp" height="32" alt="Hug"></button>
+      <button class="emoji-btn" type="button" data-file="hugging.webp" title="Hugging"><img src="hugging.webp" height="32" alt="Hugging"></button>
+      <button class="emoji-btn" type="button" data-file="bouquet.webp" title="Bouquet"><img src="bouquet.webp" height="32" alt="Bouquet"></button>
+      <button class="emoji-btn" type="button" data-file="thumbs-up.webp" title="Thumbs up"><img src="thumbs-up.webp" height="32" alt="Thumbs up"></button>
+      <button class="emoji-btn" type="button" data-file="peace.webp" title="Peace"><img src="peace.webp" height="32" alt="Peace"></button>
+      <button class="emoji-btn" type="button" data-file="cheers.webp" title="Cheers"><img src="cheers.webp" height="32" alt="Cheers"></button>
+      <button class="emoji-btn" type="button" data-file="party.webp" title="Party"><img src="party.webp" height="32" alt="Party"></button>
+      <button class="emoji-btn" type="button" data-file="dance.webp" title="Dance"><img src="dance.webp" height="32" alt="Dance"></button>
+      <button class="emoji-btn" type="button" data-file="whistle.webp" title="Whistle"><img src="whistle.webp" height="32" alt="Whistle"></button>
+      <button class="emoji-btn" type="button" data-file="devil.webp" title="Devil"><img src="devil.webp" height="32" alt="Devil"></button>
+      <button class="emoji-btn" type="button" data-file="popcorn.webp" title="Popcorn"><img src="popcorn.webp" height="32" alt="Popcorn"></button>
+      <button class="emoji-btn" type="button" data-file="praying.webp" title="Praying"><img src="praying.webp" height="32" alt="Praying"></button>
+      <button class="emoji-btn" type="button" data-file="idea.webp" title="Idea"><img src="idea.webp" height="32" alt="Idea"></button>
+      <button class="emoji-btn" type="button" data-file="scratching-head.webp" title="Scratching head"><img src="scratching-head.webp" height="32" alt="Scratching head"></button>
+      <button class="emoji-btn" type="button" data-file="surprise.webp" title="Surprise"><img src="surprise.webp" height="32" alt="Surprise"></button>
+      <button class="emoji-btn" type="button" data-file="wait-what.webp" title="Wait, what?"><img src="wait-what.webp" height="32" alt="Wait, what?"></button>
+      <button class="emoji-btn" type="button" data-file="speechless.webp" title="Speechless"><img src="speechless.webp" height="32" alt="Speechless"></button>
+      <button class="emoji-btn" type="button" data-file="shocked.webp" title="Shocked"><img src="shocked.webp" height="32" alt="Shocked"></button>
+      <button class="emoji-btn" type="button" data-file="faint.webp" title="Faint"><img src="faint.webp" height="32" alt="Faint"></button>
+      <button class="emoji-btn" type="button" data-file="yawning.webp" title="Yawning"><img src="yawning.webp" height="32" alt="Yawning"></button>
+      <button class="emoji-btn" type="button" data-file="sick.webp" title="Sick"><img src="sick.webp" height="32" alt="Sick"></button>
+      <button class="emoji-btn" type="button" data-file="sad.webp" title="Sad"><img src="sad.webp" height="32" alt="Sad"></button>
+      <button class="emoji-btn" type="button" data-file="cry.webp" title="Crying"><img src="cry.webp" height="32" alt="Crying"></button>
+      <button class="emoji-btn" type="button" data-file="facepalm.webp" title="Facepalm"><img src="facepalm.webp" height="32" alt="Facepalm"></button>
+      <button class="emoji-btn" type="button" data-file="exasperation.webp" title="Exasperation"><img src="exasperation.webp" height="32" alt="Exasperation"></button>
+      <button class="emoji-btn" type="button" data-file="annoyed.webp" title="Annoyed"><img src="annoyed.webp" height="32" alt="Annoyed"></button>
+      <button class="emoji-btn" type="button" data-file="arms-crossed.webp" title="Arms crossed"><img src="arms-crossed.webp" height="32" alt="Arms crossed"></button>
+      <button class="emoji-btn" type="button" data-file="thumbs-down.webp" title="Thumbs down"><img src="thumbs-down.webp" height="32" alt="Thumbs down"></button>
+      <button class="emoji-btn" type="button" data-file="stop.webp" title="Stop"><img src="stop.webp" height="32" alt="Stop"></button>
+      <button class="emoji-btn" type="button" data-file="pulling-hair.webp" title="Pulling hair"><img src="pulling-hair.webp" height="32" alt="Pulling hair"></button>
+      <button class="emoji-btn" type="button" data-file="banging-head.webp" title="Banging head"><img src="banging-head.webp" height="32" alt="Banging head"></button>
+      <button class="emoji-btn" type="button" data-file="angry.webp" title="Angry"><img src="angry.webp" height="32" alt="Angry"></button>
+      <button class="emoji-btn" type="button" data-file="angry-shooting.webp" title="Angry shooting"><img src="angry-shooting.webp" height="32" alt="Angry shooting"></button>
+    </div>
+
+    <h2>License</h2>
+
+    <p class="badge">
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg" alt="License: CC BY-SA 4.0">
+      </a>
+    </p>
+
+    <p>
+      Original creative contributions identified as licensed by the project maintainer are available
+      under the
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International License</a>,
+      to the extent that applicable rights exist and can be licensed.
+    </p>
+
+    <p>
+      You may use, share and adapt licensed material for personal and commercial purposes, provided
+      that you give appropriate credit, link to the license, indicate changes and distribute
+      adaptations under the same or a compatible license.
+    </p>
+
+    <h3>Suggested attribution</h3>
+    <div class="attribution-box">
+      <div>Expressive Emojis by alcalogica — CC BY-SA 4.0</div>
+      <ul>
+        <li>Project: <a href="https://github.com/alcalogica/expressive-emojis" target="_blank" rel="noopener noreferrer">https://github.com/alcalogica/expressive-emojis</a></li>
+        <li>License: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">https://creativecommons.org/licenses/by-sa/4.0/</a></li>
+      </ul>
+    </div>
+
+    <h2>Artwork and inspiration</h2>
+
+    <p>
+      This collection was developed with the assistance of generative AI, including ChatGPT. It
+      draws inspiration from the expressive style of classic animated internet emoticons.
+    </p>
+
+    <p>
+      No ownership is claimed over third-party reference artwork, generic expressions or
+      public-domain material. Third-party rights are excluded from the project's license. Material
+      requiring third-party permission is not cleared for redistribution merely by inclusion in this
+      project.
+    </p>
+
+    <p>
+      See <a href="https://github.com/alcalogica/expressive-emojis/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">CREDITS.md</a>
+      for artwork acknowledgements and
+      <a href="https://github.com/alcalogica/expressive-emojis/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>
+      for the licensing notice.
+    </p>
+
+    <h2>Contact</h2>
+
+    <p>
+      For questions about artwork, attribution or licensing, please open an issue in
+      <a href="https://github.com/alcalogica/expressive-emojis/issues" target="_blank" rel="noopener noreferrer">this repository</a>.
+    </p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const gallery = document.getElementById('emoji-gallery');
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    gallery.addEventListener('click', async (event) => {
+      const btn = event.target.closest('.emoji-btn');
+      if (!btn) return;
+
+      const file = btn.dataset.file;
+      const fullUrl = new URL(file, window.location.href).href;
+
+      try {
+        await navigator.clipboard.writeText(fullUrl);
+        toast.textContent = `Copied: ${fullUrl}`;
+      } catch {
+        toast.textContent = fullUrl;
+      }
+
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    });
+  </script>
+</body>
+</html>
