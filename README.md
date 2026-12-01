@@ -62,6 +62,16 @@ Original creative contributions identified as licensed by the project maintainer
 
 You may use, share and adapt licensed material for personal and commercial purposes, provided that you give appropriate credit, link to the license, indicate changes and distribute adaptations under the same or a compatible license.
 
+### Additional Permission for Forum Use
+
+The project maintainer, alcalogica, grants additional permission to use and share licensed Expressive Emojis in forum posts without attribution, copyright notices, source links or license links.
+
+This permission applies only to original creative contributions for which alcalogica holds the necessary rights.
+
+For all other uses, the standard terms of the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license apply.
+
+Third-party rights remain unaffected.
+
 ### Suggested attribution
 
 Expressive Emojis by alcalogica — CC BY-SA 4.0
