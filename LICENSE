@@ -1,8 +1,8 @@
-Expressive Emojis — alcalogica
+# Expressive Emojis — alcalogica
 
-Creative Commons Attribution-ShareAlike 4.0 International
+## Creative Commons Attribution-ShareAlike 4.0 International
 
-Original creative contributions identified as licensed by alcalogica are licensed under CC BY-SA 4.0, to the extent that applicable copyright and similar rights exist and can be licensed by alcalogica.
+Original creative contributions identified as licensed by alcalogica, including eligible creative direction, artwork refinements, manual graphic editing and collection design, are licensed under CC BY-SA 4.0, to the extent that applicable copyright and similar rights exist and can be licensed by alcalogica.
 
 SPDX-License-Identifier: CC-BY-SA-4.0
 
@@ -14,14 +14,27 @@ https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 This notice incorporates the official license by reference.
 
-Third-party artwork and underlying third-party rights are excluded from this grant. No exclusive rights are claimed over public-domain material or elements not eligible for copyright protection. Material with unresolved third-party permissions is not cleared for redistribution under this notice.
+Third-party artwork and underlying third-party rights are excluded from this grant. No exclusive rights are claimed over public-domain material or elements not eligible for copyright protection.
+
+Material with unresolved third-party permissions is not cleared for redistribution under this notice.
 
 The licensed material is provided subject to the disclaimers and limitations in the official license.
 
-Additional Permission for Forum Use
+## Additional Permission for Forum Use
 
-The project maintainer, alcalogica, grants additional permission to use and share licensed Expressive Emojis in forum posts without attribution, copyright notices, source links or license links.
-This permission applies only to original creative contributions for which alcalogica holds the necessary rights.
-For all other uses, the standard terms of the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license apply.
+The project maintainer, alcalogica, grants additional permission to use, display and share individual licensed Expressive Emojis as emoticons or reactions in online forum posts and comments without attribution, copyright notices, source links or license links.
+
+This permission applies to both personal and commercial forum participation, but only to material for which alcalogica holds the necessary licensing rights.
+
+This additional permission does not extend to the redistribution of emoji collections, standalone emoji packs, image libraries or modified collections.
+
+For uses outside the scope of this additional permission, the standard terms of the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0) apply wherever applicable.
 
 Third-party rights remain unaffected.
+
+## Credits and Inspiration
+
+For information about creative contributions, AI assistance, historical inspiration and third-party references, see CREDITS.md.
+
+Project:
+https://github.com/alcalogica/expressive-emojis
