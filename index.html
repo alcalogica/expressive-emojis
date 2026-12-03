@@ -158,26 +158,16 @@
     .toast.show {
       opacity: 1;
     }
-  </style>
+  [hidden] { display: none !important; }
+.language-switch { display:flex; justify-content:flex-end; gap:.4rem; margin-bottom:1rem; }
+.language-switch button { font:inherit; color:var(--text); background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:.35rem .7rem; cursor:pointer; }
+.language-switch button[aria-pressed="true"] { color:var(--bg); background:var(--text); }
+</style>
 </head>
 <body>
   <main>
-    <h1>Expressive Emojis</h1>
-
-    <p>
-      A nostalgic collection of expressive, AI-assisted emojis, created and curated by
-      <strong>alcalogica</strong>.
-    </p>
-
-    <p>
-      Inspired by the classic animated emoticons of early internet forums, the project explores new
-      visual interpretations of familiar emotions, facial expressions and gestures, with an emphasis
-      on consistent sizing, expressive faces and gentle animation.
-    </p>
-
-    <h2>Emoji Gallery</h2>
-    <p class="gallery-hint">Click any emoji to copy its direct URL.</p>
-
+<nav class="language-switch" aria-label="Language / Език"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="bg" aria-pressed="false">Български</button></nav><section lang="en" data-language="en"><h1>Expressive Emojis</h1><p>A nostalgic collection of 45 animated emojis inspired by classic forum emoticons.</p><p>The collection explores new visual interpretations of familiar emotions, facial expressions and gestures, with an emphasis on a consistent visual style and expressive animation.</p><p>Created with the assistance of generative AI (ChatGPT), based on an original creative concept, with individual curation, manual graphic editing, color and background adjustments, resizing and WebP optimization using a custom script for use in online forums.</p><p><strong>Creative concept, art direction, curation and graphic editing:</strong> alcalogica</p><h2>Emoji Gallery</h2><p class="gallery-hint">Click any emoji to copy its direct URL.</p></section>
+<section lang="bg" data-language="bg" hidden><h1>Изразителни емоджита</h1><p>Носталгична колекция от 45 анимирани емоджита, вдъхновени от класическите форумни емотикони.</p><p>Колекцията представя нови визуални интерпретации на познати емоции, изражения и жестове, с акцент върху единния графичен стил и изразителната анимация.</p><p>Създадени с помощта на генеративен изкуствен интелект (ChatGPT) по авторска концепция, с индивидуален подбор, ръчна графична обработка, корекции на цветове и фонове, преоразмеряване и оптимизация във формат WebP чрез собствен скрипт за използване във форуми.</p><p><strong>Концепция, творческо ръководство, подбор и графична обработка:</strong> alcalogica</p><h2>Галерия с емоджита</h2><p class="gallery-hint">Натиснете емоджи, за да копирате директния му URL адрес.</p></section>
     <div class="gallery" id="emoji-gallery">
       <button class="emoji-btn" type="button" data-file="smile.webp" title="Smile"><img src="smile.webp" height="22" alt="Smile"></button>
       <button class="emoji-btn" type="button" data-file="grin.webp" title="Grin"><img src="grin.webp" height="22" alt="Grin"></button>
@@ -226,7 +216,7 @@
       <button class="emoji-btn" type="button" data-file="angry-shooting.webp" title="Angry shooting"><img src="angry-shooting.webp" height="22" alt="Angry shooting"></button>
     </div>
 
-    <h2>License</h2>
+<section lang="en" data-language="en">    <h2>License</h2>
 
     <p class="badge">
       <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
@@ -259,8 +249,7 @@
     <h2>Artwork and inspiration</h2>
 
     <p>
-      This collection was developed with the assistance of generative AI, including ChatGPT. It
-      draws inspiration from the expressive style of classic animated internet emoticons.
+      The collection draws inspiration from the expressive style and characteristic movements of classic animated internet emoticons.
     </p>
 
     <p>
@@ -283,11 +272,28 @@
       For questions about artwork, attribution or licensing, please open an issue in
       <a href="https://github.com/alcalogica/expressive-emojis/issues" target="_blank" rel="noopener noreferrer">this repository</a>.
     </p>
+</section>
+<section lang="bg" data-language="bg" hidden><h2>Лиценз</h2><p class="badge"><a href="https://creativecommons.org/licenses/by-sa/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg" alt="CC BY-SA 4.0"></a></p><p>Оригиналният творчески принос в проекта се предоставя под <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>, доколкото съществуват приложими авторски права и те могат да бъдат лицензирани.</p><p>Разрешено е използването, копирането, адаптирането и разпространението на лицензирания материал, включително с търговска цел, при посочване на авторството, предоставяне на линк към лиценза, обозначаване на промените и разпространение на адаптациите под същия или съвместим лиценз.</p><h3>Препоръчително посочване на авторството</h3><div class="attribution-box">Expressive Emojis by alcalogica — CC BY-SA 4.0<ul><li>Проект: <a href="https://github.com/alcalogica/expressive-emojis">https://github.com/alcalogica/expressive-emojis</a></li><li>Лиценз: <a href="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</a></li></ul></div><h2>Художествена концепция и вдъхновение</h2><p>Колекцията черпи вдъхновение от изразителността и характерните движения на класическите анимирани емотикони от ранните интернет форуми.</p><p>Не се претендират авторски права върху чужди референтни изображения, общоприети емоции, изражения, жестове или материали, които са обществено достояние. Правата на трети лица не са обхванати от лиценза на проекта. Включването на материал, изискващ разрешение от трети лица, само по себе си не предоставя право за неговото разпространение.</p><p>Вижте <a href="https://github.com/alcalogica/expressive-emojis/blob/main/CREDITS.md">CREDITS.md</a> за информация относно източниците и <a href="https://github.com/alcalogica/expressive-emojis/blob/main/LICENSE">LICENSE</a> за лицензионното известие.</p><h2>Контакти</h2><p>За въпроси относно изображенията, авторството или лицензирането, отворете тема в <a href="https://github.com/alcalogica/expressive-emojis/issues">хранилището на проекта</a>.</p></section>
   </main>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
+    const bgLabels = ["Усмивка", "Широка усмивка", "Хахаха", "Смях", "Търкаляне от смях", "Кикот", "Намигване", "Закачка", "Ухилване", "Изчервяване", "Флирт", "Любов", "Прегръдка", "Прегръщане", "Букет", "Палец нагоре", "Мир", "Наздраве", "Парти", "Танц", "Подсвиркване", "Дяволче", "Пуканки", "Молитва", "Идея", "Чесане по главата", "Изненада", "Чакай, какво?", "Без думи", "Шок", "Припадък", "Прозяване", "Болен", "Тъга", "Плач", "Длан на лицето", "Досада", "Раздразнение", "Скръстени ръце", "Палец надолу", "Стоп", "Скубане на косата", "Удряне на главата", "Гняв", "Ядосана стрелба"];
+    const emojiButtons = [...document.querySelectorAll('.emoji-btn')];
+    const enLabels = emojiButtons.map(b => b.title);
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.title = lang === 'bg' ? 'Изразителни емоджита — alcalogica' : 'Expressive Emojis — alcalogica';
+      document.querySelectorAll('[data-language]').forEach(el => el.hidden = el.dataset.language !== lang);
+      document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+      emojiButtons.forEach((b,i) => { b.title = (lang === 'bg' ? bgLabels : enLabels)[i]; b.querySelector('img').alt = b.title; });
+      try { localStorage.setItem('expressive-language', lang); } catch {}
+    }
+    document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLanguage(b.dataset.lang)));
+    let preferred = navigator.language.startsWith('bg') ? 'bg' : 'en';
+    try { const saved = localStorage.getItem('expressive-language'); if (saved === 'bg' || saved === 'en') preferred = saved; } catch {}
+    setLanguage(preferred);
     const gallery = document.getElementById('emoji-gallery');
     const toast = document.getElementById('toast');
     let toastTimer;
@@ -301,7 +307,7 @@
 
       try {
         await navigator.clipboard.writeText(fullUrl);
-        toast.textContent = `Copied: ${fullUrl}`;
+        toast.textContent = `${document.documentElement.lang === 'bg' ? 'Копирано' : 'Copied'}: ${fullUrl}`;
       } catch {
         toast.textContent = fullUrl;
       }
