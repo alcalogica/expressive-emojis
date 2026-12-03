@@ -1,8 +1,15 @@
+
 # Expressive Emojis
 
-A nostalgic collection of expressive, AI-assisted emojis, created and curated by **alcalogica**.
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-Inspired by the classic animated emoticons of early internet forums, the project explores new visual interpretations of familiar emotions, facial expressions and gestures, with an emphasis on consistent sizing, expressive faces and gentle animation.
+A nostalgic collection of 45 animated emojis inspired by the classic animated emoticons of early internet forums.
+
+The project explores new visual interpretations of familiar emotions, facial expressions and gestures, with an emphasis on a consistent visual style, expressive faces and gentle animation.
+
+Created with the assistance of generative AI, based on an original creative concept, with individual curation, manual graphic editing, color and background adjustments, size adaptation and WebP optimization for use in online forums.
+
+**Creative concept, art direction, curation and graphic editing:** alcalogica
 
 ## Emoji Gallery
 
@@ -54,39 +61,99 @@ Inspired by the classic animated emoticons of early internet forums, the project
   <img src="angry-shooting.webp" height="32" align="middle" alt="Angry shooting">
 </p>
 
+### Online Gallery
+
+Browse the interactive gallery, preview the animations and copy individual emoji URLs:
+
+**[Expressive Emojis — Online Gallery](https://alc-em.pages.dev/)**
+
+The gallery is available in English and Bulgarian.
+
+## Features
+
+- 45 animated emojis.
+- Consistent visual style and expressive animations.
+- Animated WebP format.
+- Optimized for online forums.
+- Direct image URLs for easy embedding.
+- Additional permission for attribution-free forum use.
+- Ready-to-import JSON collection for the BG-Mamma browser extension.
+
+The JSON collection is available in the
+[Emoji Packs Catalog](https://ext.freedev.app/emoji-packs).
+
+## Creative Process
+
+The collection combines AI-assisted image generation with human creative direction, individual curation, manual graphic editing and technical optimization.
+
+The development process includes:
+
+- Creative concepts and animation direction.
+- Visual interpretation of familiar emotions and gestures.
+- Individual selection and refinement of generated artwork.
+- Manual color and background adjustments.
+- Graphic editing and size adaptation.
+- Conversion to animated WebP using custom scripts.
+- Optimization for consistent presentation in online forums.
+
+ChatGPT and generative AI were used as creative tools throughout the development process.
+
 ## License
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+Original creative contributions identified as licensed by alcalogica are available under the
+[Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/),
+to the extent that applicable copyright and similar rights exist and can be licensed by alcalogica.
 
-Original creative contributions identified as licensed by the project maintainer are available under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/), to the extent that applicable rights exist and can be licensed.
+You may use, copy, share and adapt the licensed material, including for commercial purposes, provided that you give appropriate credit, link to the license, indicate any changes and distribute adaptations under the same or a compatible license.
 
-You may use, share and adapt licensed material for personal and commercial purposes, provided that you give appropriate credit, link to the license, indicate changes and distribute adaptations under the same or a compatible license.
+See [LICENSE](LICENSE) for the licensing notice and the
+[official legal text](https://creativecommons.org/licenses/by-sa/4.0/legalcode)
+for the governing license terms.
 
 ### Additional Permission for Forum Use
 
-The project maintainer, alcalogica, grants additional permission to use and share licensed Expressive Emojis in forum posts without attribution, copyright notices, source links or license links.
+The project maintainer, alcalogica, grants additional permission to use, display and share individual licensed Expressive Emojis as emoticons or reactions in online forum posts and comments without attribution, copyright notices, source links or license links.
 
-This permission applies only to original creative contributions for which alcalogica holds the necessary rights.
+This permission applies to both personal and commercial forum participation, but only to material for which alcalogica holds the necessary licensing rights.
 
-For all other uses, the standard terms of the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license apply.
+This additional permission does not extend to the redistribution of emoji collections, standalone emoji packs, image libraries or modified collections.
+
+For uses outside the scope of this additional permission, the standard terms of the Creative Commons Attribution-ShareAlike 4.0 International License apply wherever applicable.
 
 Third-party rights remain unaffected.
 
-### Suggested attribution
+### Suggested Attribution
 
-Expressive Emojis by alcalogica — CC BY-SA 4.0
+When attribution is required or voluntarily provided:
+
+> Expressive Emojis by alcalogica — CC BY-SA 4.0
 
 - Project: https://github.com/alcalogica/expressive-emojis
 - License: https://creativecommons.org/licenses/by-sa/4.0/
 
-## Artwork and inspiration
+## Artwork and Inspiration
 
-This collection was developed with the assistance of generative AI, including ChatGPT. It draws inspiration from the expressive style of classic animated internet emoticons.
+The collection draws inspiration from the expressive style, familiar gestures and characteristic movements of classic animated internet emoticons.
 
-No ownership is claimed over third-party reference artwork, generic expressions or public-domain material. Third-party rights are excluded from the project's license. Material requiring third-party permission is not cleared for redistribution merely by inclusion in this project.
+Some creations use historical emoticons as visual references for expressions, gestures and movements. The resulting artwork has been individually reviewed, curated and, where needed, manually edited.
 
-See [CREDITS.md](CREDITS.md) for artwork acknowledgements and [LICENSE](LICENSE) for the licensing notice.
+No ownership is claimed over original third-party reference artwork, generic emotions, facial expressions, gestures or public-domain material.
+
+Third-party artwork and underlying third-party rights are excluded from the project's license.
+
+Where a creation incorporates or closely resembles protected third-party expression, any necessary permissions must be established before redistribution. Attribution alone does not replace permission.
+
+Material requiring third-party permission is not cleared for redistribution merely by inclusion in this project.
+
+See [CREDITS.md](CREDITS.md) for further information about creative contributions, AI assistance, historical inspiration and artwork acknowledgements.
 
 ## Contact
 
-For questions about artwork, attribution or licensing, please open an issue in this repository.
+For questions, suggestions, artwork acknowledgements, attribution or licensing concerns, please open an issue in the
+[GitHub repository](https://github.com/alcalogica/expressive-emojis/issues).
+
+If you recognize original reference artwork or have information about its authorship or licensing, your contribution is welcome.
+
+---
+
+Independently developed and maintained by **alcalogica**.
